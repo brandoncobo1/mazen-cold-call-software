@@ -409,7 +409,7 @@ export function CallNavigatorClient({
   }
 
   return (
-    <div className="flex flex-1 flex-col">
+    <div className="flex min-h-0 flex-1 flex-col">
       <CallTopBar
         clinicName={call.clinicNameSnapshot}
         status={status}
@@ -418,7 +418,7 @@ export function CallNavigatorClient({
         onEndCall={() => setOutcomeModalOpen(true)}
       />
 
-      <div className="flex-1 overflow-y-auto px-4 py-4 md:px-6 md:py-6">
+      <div className="min-h-0 flex-1 overflow-y-auto px-4 py-4 md:px-6 md:py-6">
         <div className="mx-auto flex max-w-[1400px] flex-col gap-4 lg:grid lg:grid-cols-[7fr_3fr] lg:items-start">
           <div className="flex min-w-0 flex-col gap-4">
             <div className="flex flex-wrap items-center justify-between gap-2">

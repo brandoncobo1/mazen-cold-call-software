@@ -54,3 +54,6 @@ skills-lock.json
 # local sqlite artifacts (superseded by Postgres)
 prisma/dev.db
 prisma/dev.db-journal
+
+.vercel
+.env*
